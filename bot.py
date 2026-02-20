@@ -3,7 +3,7 @@ from flask import Flask, request
 from telegram import Update
 from telegram.ext import ApplicationBuilder, CommandHandler, ContextTypes
 
-TOKEN = os.getenv("8536590265:AAF3G38FOi09yrFqK2IpIm5MgHmDAniPADQ")
+TOKEN = os.getenv("BOT_TOKEN")
 
 app = Flask(__name__)
 application = ApplicationBuilder().token(TOKEN).build()
